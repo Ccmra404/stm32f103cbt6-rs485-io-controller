@@ -58,11 +58,20 @@ flowchart LR
 
 > `82 × 82 mm` · `2-Layer 1oz` · `24V 隔离供电` · `6DI / 12DO / 4AD / RS485 / USB / SWD` · `DRC 0/0`
 
-| 3D 正面渲染 | 3D 背面渲染 |
+| 实物正面（已上电调试与程序烧录） | 实物背面（双层工艺与底层通道丝印） |
 | :---: | :---: |
+| <img src="./docs/images/main-real-top.jpg" width="430" alt="Main Real Top" /> | <img src="./docs/images/main-real-bottom.jpg" width="430" alt="Main Real Bottom" /> |
+| **3D 正面渲染** | **3D 背面渲染** |
 | <img src="./docs/images/main-3d-top.jpg" width="430" alt="Main 3D Top" /> | <img src="./docs/images/main-3d-bottom.jpg" width="430" alt="Main 3D Bottom" /> |
-| **2D 正面（Top Layer）** | **2D 背面（Bottom Layer，实物正视）** |
+
+<details>
+<summary>展开查看主控板 2D PCB 正反面版图</summary>
+
+| 2D 正面（Top Layer） | 2D 背面（Bottom Layer，实物正视） |
+| :---: | :---: |
 | <img src="./docs/images/pcb-top.png" width="430" alt="Main 2D Top" /> | <img src="./docs/images/pcb-bottom.png" width="430" alt="Main 2D Bottom" /> |
+
+</details>
 
 ---
 
