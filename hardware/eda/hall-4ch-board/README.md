@@ -2,11 +2,13 @@
 
 > **状态（2026-12-03）：** 原理图与双层 PCB 已定版并通过严格物理 + 网表全项 DRC（`0 Error / 0 Warning`），待打样实测。原生 嘉立创EDA 专业版工程见本目录 [`4路霍尔电流采样板/`](./4路霍尔电流采样板/)。
 
-| 3D 正面渲染 | 3D 背面渲染 |
+| 实物试装实拍 | 3D 正面渲染 |
 | :---: | :---: |
-| ![4路霍尔电流采样板 3D 正面](../../../docs/images/hall-4ch-3d-top.jpg) | ![4路霍尔电流采样板 3D 背面](../../../docs/images/hall-4ch-3d-bottom.jpg) |
+| ![4路霍尔电流采样板实物](../../../docs/images/hall-4ch-real.jpg) | ![4路霍尔电流采样板 3D 正面](../../../docs/images/hall-4ch-3d-top.jpg) |
 
-![4路霍尔电流采样板 2D PCB](../../../docs/images/hall-4ch-pcb.png)
+| 3D 背面渲染 | 2D PCB 版图 |
+| :---: | :---: |
+| ![4路霍尔电流采样板 3D 背面](../../../docs/images/hall-4ch-3d-bottom.jpg) | ![4路霍尔电流采样板 2D PCB](../../../docs/images/hall-4ch-pcb.png) |
 
 ## 1. 设计目标与接口对接
 

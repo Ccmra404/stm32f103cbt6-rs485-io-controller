@@ -79,15 +79,17 @@ flowchart LR
 
 > `134 × 71 mm` · `100V / 30A 直流一次侧` · `CH704050CT (±50A / 4800 Vrms)` · `17.8 mm 无铜隔离带` · `DRC 0/0`
 
-| 3D 正面渲染 | 2D PCB 版图 |
+| 实物试装实拍 | 3D 正面渲染 |
 | :---: | :---: |
-| <img src="./docs/images/hall-4ch-3d-top.jpg" width="430" alt="Hall 3D Top" /> | <img src="./docs/images/hall-4ch-pcb.png" width="430" alt="Hall 2D PCB" /> |
+| <img src="./docs/images/hall-4ch-real.jpg" width="430" alt="Hall 4ch Real" /> | <img src="./docs/images/hall-4ch-3d-top.jpg" width="430" alt="Hall 3D Top" /> |
 
 <details>
-<summary>展开查看 3D 背面渲染（双面 6mm 宽铜条与通道/极性丝印）</summary>
-<div align="center">
-  <img src="./docs/images/hall-4ch-3d-bottom.jpg" width="680" alt="Hall 3D Bottom" />
-</div>
+<summary>展开查看 2D PCB 版图与 3D 背面渲染（双面 6mm 宽铜条与通道/极性丝印）</summary>
+
+| 2D PCB 版图 | 3D 背面渲染 |
+| :---: | :---: |
+| <img src="./docs/images/hall-4ch-pcb.png" width="430" alt="Hall 2D PCB" /> | <img src="./docs/images/hall-4ch-3d-bottom.jpg" width="430" alt="Hall 3D Bottom" /> |
+
 </details>
 
 ---
